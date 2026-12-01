@@ -2,7 +2,15 @@
   "name": "@geo-explorer/source",
   "version": "0.0.0",
   "license": "MIT",
-  "scripts": {},
+  "scripts": {
+    "dev:web": "nx serve web",
+    "dev:api": "nx serve api",
+    "build:web": "nx build web",
+    "build:api": "nx build api",
+    "test:web": "nx test web",
+    "test:api": "nx test api",
+    "build:all": "nx run-many -t build"
+  },
   "private": true,
   "dependencies": {
     "@nestjs/common": "^12.0.0",
